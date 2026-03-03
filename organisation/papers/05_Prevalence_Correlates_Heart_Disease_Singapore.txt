@@ -1,0 +1,18 @@
+Source #5
+=========
+
+Title: Prevalence and correlates of heart disease among adults in Singapore
+
+Authors: Louisa Picco, Mythily Subramaniam, Edimansyah Abdin, Janhavi Ajit Vaingankar, Siow Ann Chong
+
+DOI: https://doi.org/10.1016/j.ajp.2015.12.005
+PubMed: https://pubmed.ncbi.nlm.nih.gov/26957336/
+
+Database: PubMed / MEDLINE (Psychosis-related)
+
+---
+
+Abstract
+Heart disease is one of the leading causes of morbidity and mortality worldwide and it has been well established that it is associated with both mental and physical conditions. This paper describes the prevalence of heart disease with mental disorders and other chronic physical conditions among the Singapore resident population. Data were from the Singapore Mental Health Study which was a representative, cross-sectional epidemiological survey undertaken with 6616 Singapore residents, between December 2009 and December 2010. The Composite International Diagnostic Interview Version 3.0 was used to establish the diagnosis of mental disorders, while a chronic medical conditions checklist was used to gather information on 15 physical conditions, including various forms of heart disease. Health-related quality of life was measured using the Euro-Quality of Life Scale (EQ-5D). The lifetime prevalence of heart disease was 2.8%. Socio-demographic correlates of heart disease included older age, Indian ethnicity, secondary education (vs. tertiary) and being economically inactive. After adjusting for socio-demographic variables and other comorbid physical and mental disorders, the prevalence of major depressive disorder and bipolar disorder were significantly higher among those with heart disease, as were diabetes, arthritis, kidney failure and lung disease. These findings highlight important associations between heart disease and various socio-demographic correlates, mental disorders and physical conditions. Given the high prevalence of mood disorders among heart disease patients, timely and appropriate screening and treatment of mental disorders among this group is essential.
+
+

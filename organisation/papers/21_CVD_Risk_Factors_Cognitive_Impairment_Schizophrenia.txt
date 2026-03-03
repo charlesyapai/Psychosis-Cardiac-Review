@@ -1,0 +1,347 @@
+Source #21
+==========
+
+Title: Association Between Cardiovascular Risk Factors and Cognitive Impairment in People With Schizophrenia
+
+Authors: Katsuhiko Hagi, Tadashi Nosaka, Dwight Dickinson, Jean Pierre Lindenmayer, Jimmy Lee, Joseph Friedman, Laurent Boyer, Mei Han, Nur Amirah Abdul-Rashid, Christoph U. Correll
+
+DOI: https://doi.org/10.1001/jamapsychiatry.2021.0015
+Link: https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2777004
+Journal: JAMA Psychiatry (2021)
+
+Database: Others / Google Scholar
+
+NOTE from original search: "No SEA focus" - this paper is not specifically focused on Southeast Asia.
+
+---
+
+
+
+Key Points
+Question  Is there a significant association between cardiovascular disease risk factors such as metabolic syndrome and its constituent disorders and cognitive impairment in schizophrenia assessed using validated measures?
+
+Findings  In this systematic review and meta-analysis of 27 studies involving 10 174 individuals with schizophrenia, global cognitive deficits were larger in individuals with (vs without) metabolic syndrome (13 studies; n = 2800). Among constituent metabolic syndrome disorders, diabetes (8 studies; n = 2976) and hypertension (5 studies; n = 1899) were associated with significant cognitive impairment, while obesity and dyslipidemia were not.
+
+Meaning  The presence of metabolic disorders is significantly associated with cognitive deficits observed during the course of schizophrenia.
+
+Abstract
+Importance  Schizophrenia is associated with cognitive dysfunction and cardiovascular risk factors, including metabolic syndrome (MetS) and its constituent criteria. Cognitive dysfunction and cardiovascular risk factors can worsen cognition in the general population and may contribute to cognitive impairment in schizophrenia.
+
+Objective  To study the association between cognitive dysfunction and cardiovascular risk factors and cognitive impairment in individuals with schizophrenia.
+
+Data Sources  A search was conducted of Embase, Scopus, MEDLINE, PubMed, and Cochrane databases from inception to February 25, 2020, using terms that included synonyms of schizophrenia AND metabolic adversities AND cognitive function. Conference proceedings, clinical trial registries, and reference lists of relevant publications were also searched.
+
+Study Selection  Studies were included that (1) examined cognitive functioning in patients with schizophrenia or schizoaffective disorder; (2) investigated the association of cardiovascular disease risk factors, including MetS, diabetes, obesity, overweight, obesity or overweight, hypertension, dyslipidemia, and insulin resistance with outcomes; and (3) compared cognitive performance of patients with schizophrenia/schizoaffective disorder between those with vs without cardiovascular disease risk factors.
+
+Data Extraction and Synthesis  Extraction of data was conducted by 2 to 3 independent reviewers per article. Data were meta-analyzed using a random-effects model.
+
+Main Outcomes and Measures  The primary outcome was global cognition, defined as a test score using clinically validated measures of overall cognitive functioning.
+
+Results  Twenty-seven studies involving 10 174 individuals with schizophrenia were included. Significantly greater global cognitive deficits were present in patients with schizophrenia who had MetS (13 studies; n = 2800; effect size [ES] = 0.31; 95% CI, 0.13-0.50; P = .001), diabetes (8 studies; n = 2976; ES = 0.32; 95% CI, 0.23-0.42; P < .001), or hypertension (5 studies; n = 1899; ES = 0.21; 95% CI, 0.11-0.31; P < .001); nonsignificantly greater deficits were present in patients with obesity (8 studies; n = 2779; P = .20), overweight (8 studies; n = 2825; P = .41), and insulin resistance (1 study; n = 193; P = .18). Worse performance in specific cognitive domains was associated with cognitive dysfunction and cardiovascular risk factors regarding 5 domains in patients with diabetes (ES range, 0.23 [95% CI, 0.12-0.33] to 0.40 [95% CI, 0.20-0.61]) and 4 domains with MetS (ES range, 0.15 [95% CI, 0.03-0.28] to 0.40 [95% CI, 0.20-0.61]) and hypertension (ES range, 0.15 [95% CI, 0.04-0.26] to 0.27 [95% CI, 0.15-0.39]).
+
+Conclusions and Relevance  In this systematic review and meta-analysis, MetS, diabetes, and hypertension were significantly associated with global cognitive impairment in people with schizophrenia.
+
+Introduction
+Schizophrenia is a severe and disabling disorder characterized by a significantly reduced life expectancy that is largely attributable to increased rates of cardiovascular disease (CVD).1,2 A major risk factor for CVD is metabolic syndrome (MetS) and its constituent medical criteria, both of which are notably higher in patients with schizophrenia.3 The diagnosis of schizophrenia appears to be associated with a MetS diathesis that is exacerbated by antipsychotic therapy, with marked differences reported across individual medications in their effects on weight and metabolic parameters.3-5
+
+Evidence suggests that MetS and its constituent medical criteria are risk factors for clinically significant cognitive impairment both in the general population and in patients with a diagnosis of schizophrenia.6,7 Cognitive impairment is a hallmark of schizophrenia that is significantly correlated with functional outcomes and has been shown to be persistent over the course of illness and minimally improved by antipsychotic therapy.8,9
+
+In a prior systematic review and meta-analysis of 12 studies investigating the association of MetS and diabetes with cognitive impairment in schizophrenia,7 comorbid MetS (6 studies; n = 2343), and diabetes (6 studies; n = 2897) were significantly associated with cognitive deficits (effect size = 0.28 each). Because of the clinical importance of understanding the association between metabolic risk factors and cognitive impairment in schizophrenia, we conducted a systematic review and meta-analysis that included a much expanded data set consisting of all studies investigating the association of risk factors for CVD with cognitive function in schizophrenia. We hypothesized that MetS and its constituent metabolic risk factors would be significantly associated with cognitive deficits in schizophrenia.
+
+Methods
+An electronic literature search was conducted by 2 or more independent reviewers (K.H., T.N., and C.U.C.; investigators and research staff) in Embase, Scopus, MEDLINE, PubMed, and Cochrane library from database inception to February 25, 2020, using search terms (eAppendix in the Supplement) that included synonyms of schizophrenia AND metabolic adversities AND cognitive function. We also searched conference proceedings, clinical trial registries, and reference lists of relevant publications.
+
+We included studies that (1) examined cognitive functioning in patients with schizophrenia or schizoaffective disorder; (2) investigated the association of CVD risk factors, including MetS, diabetes, obesity (body mass index [calculated as weight in kilograms divided by height in meters squared] ≥30), overweight (body mass index ≥25-29.9), obesity or overweight (body mass index, ≥25), hypertension, dyslipidemia, and insulin resistance with outcomes; and (3) compared cognitive performance of patients with schizophrenia/schizoaffective disorder between those with vs without CVD risk factors. A quality assessment of the included studies is provided in eTable 1 in the Supplement. All methods and results are reported following the Preferred Reporting Items for Systematic Reviews and Meta-analyses (PRISMA) reporting guideline.10
+
+Data were extracted independently by 2 or more reviewers (K.H., T.N., and C.U.C.). Disagreements were resolved by consensus. Where necessary, authors of included articles were contacted to provide missing information and unpublished data. This included data from the corresponding author of Boyer et al11 on patients with schizophrenia, diabetes, obesity, overweight, and hypertension (not reported in their study). We also obtained unpublished data on 613 patients with schizophrenia, obesity, and overweight from the corresponding author of Han et al12 (not reported in their study); on 300 patients with schizophrenia, obesity, overweight, hypertension, and dyslipidemia from the corresponding author of Dickinson et al13 (not reported in their study); on 272 patients with schizophrenia, obesity, and overweight from the corresponding author of Friedman et al14 (not reported in their study); and on 596 patients with schizophrenia from the corresponding author of Rashid et al15 (not reported in their study).
+
+The primary outcome was global cognition, defined as a test score using clinically validated measures of overall cognitive functioning. In studies that did not include a measure of global cognition, an effect size for global cognition was calculated by averaging effect sizes of individual cognitive domains. Secondary outcomes included individual cognitive domains (attention/vigilance, processing speed, reasoning/problem solving, verbal learning, visual learning, working memory). If more than 1 cognitive variable was available for a cognitive domain, an effect size for that cognitive domain was calculated by averaging effect sizes of individual tests. eTable 2 in the Supplement presents the specific tests included within each cognitive domain.
+
+Data were double entered into and meta-analyzed with Comprehensive Meta-Analysis version 3 (BioStat) using a random-effects model. Effect sizes in global cognition and each individual cognitive domain were calculated within individual studies as Hedges g comparing the mean (SD) scores in patients with schizophrenia with vs without each specific CVD risk factor. We then calculated the mean Hedges g across studies along with 95% CIs. For Guo et al,16 the composite z scores of the normal weight, overweight, and obese groups were reported to be 0.20, 0.10, and 0.01, respectively, but when the effect sizes were calculated using these values, Hedges g for the obese group exceeded 5.0. As the authors described in their article16 that the statistical value for normal weight vs obese was P = .004, this clearly did not match the composite z score as described, which, with an effect size of more than 5.0, would have produced a P value by many orders of magnitude smaller. Therefore, because we were unable to get clarification from the authors, we recalculated the effect size, assuming that the correct composite z score for normal weight and overweight were 0.02 and 0.01, respectively.
+
+As a measure of heterogeneity, I2 is reported. If I2 was 50% or more, we considered heterogeneity to be substantial. In case such heterogeneity was found in the analysis of the primary outcome, we performed a leave-1-out meta-analysis to check how each individual study affected the overall estimate of the rest of the studies. τ2 Was used as an estimate of degree of between-study variance. To assess potential publication bias, funnel plots were examined visually. A funnel plot is a scatterplot that displays the treatment effect size against a measure of study precision. Funnel plots are used to visually detect bias or systematic heterogeneity, which is indicated by an asymmetric funnel (typically resulting from small study effects). Egger regression test and the trim-and-fill method were used for the primary outcome whenever 3 or more studies were analyzed. Significance for Egger test was set as P = .10 to account for the smaller number of studies for some outcomes.
+
+Finally, we conducted exploratory subgroup and meta-regression analyses, investigating the potential effect of the following moderator variables with sufficient data: study region, mean population age, duration of education, and illness duration.
+
+Results
+Search Results
+Altogether, 1678 references were identified (Figure 1). After removing 174 that were clearly not relevant or duplicates, we excluded 1466 of the remaining 1504 references based on title and abstract inspection. Of 38 full-text inspected articles, 15 were dropped (Figure 1). We added 4 hand-searched studies and unpublished data, resulting in 27 meta-analyzed studies (eTable 3 in the Supplement), 25 of which have been published.11-35
+
+Figure 1.  Flow Diagram
+View LargeDownload
+Flow Diagram(opens in new tab)
+Study and Participant Characteristics
+The 27 studies included 10 174 participants (median [range] participants per study, 196 [46-1719]) with a mean (SD) age of 42.1 (8.7) years (range, 27.5-64.1 years). Overall, 6488 participants (63.8%) were male and 3000 (29.5%) were White. The mean (SD) illness duration was 14.4 (8.2) years (range, 2.1-37.0 years), and the mean (SD) years of education was 11.8 (1.7) (range, 8.4-14.7). Studies were mainly conducted in China (9 studies; n = 3489), followed by the US (7 studies; n = 3923), Europe (7 studies; n = 802), Singapore (1 study; n = 1719), India (1 study; n = 121), and Egypt (1 study; n = 120) (eTable 3 in the Supplement).
+
+Cognition and Cardiovascular Risk Factors
+For global cognition, differences in Hedges g between patients with schizophrenia with vs without cognitive dysfunction and cardiovascular risk factors ranged from −0.20 to 0.70 for global cognition, with all point estimates, except for dyslipidemia, indicating poorer cognition for patients with specific cognitive dysfunction and cardiovascular risk factors, but with wide CIs for obesity, overweight, and obesity/overweight (Figure 2).
+
+Figure 2.  Forest Plot of Global Cognitive Differences Between Patients With Schizophrenia With and Without Cognitive Dysfunction and Cardiovascular Risk Factors (CVRF)
+View LargeDownload
+Forest Plot of Global Cognitive Differences Between Patients With Schizophrenia With and Without Cognitive Dysfunction and Cardiovascular Risk Factors (CVRF)(opens in new tab)
+BMI indicates body mass index (calculated as weight in kilograms divided by height in meters squared); CVD, cardiovascular disease; MetS, metabolic syndrome; NA, not applicable.
+
+MetS
+Global cognition was significantly associated with more impairment in patients with schizophrenia with MetS vs without MetS (13 studies; n = 2800; Hedges g = 0.31; 95% CI, 0.13-0.50; P = .001; I2 = 77.7%) (Table; eFigure 1 in the Supplement). As a result of the leave-1-out meta-analysis, we found an obvious outlier study. Excluding the outlier study,29 the primary finding remained similar, but heterogeneity decreased to less than 50% (12 studies; n = 2641; Hedges g = 0.23; 95% CI, 0.10-0.35; P < .001; I2 = 45.5%) (eTable 4 in the Supplement). Similarly, patients with schizophrenia with vs without MetS also performed significantly worse in reasoning/problem solving (2 studies; n = 1282; Hedges g = 0.16; 95% CI, 0.05-0.27; P = .006; I2 = 0%), speed of processing (11 studies; n = 2605; Hedges g = 0.18; 95% CI, 0.08-0.29; P < .001; I2 = 23.4%), verbal learning (11 studies; n = 2564; Hedges g = 0.40; 95% CI, 0.20-0.61; P < .001; I2 = 79.6%), and attention/vigilance (11 studies; n = 2405; Hedges g = 0.15; 95% CI, 0.03-0.28; P = .02; I2 = 36.8%). There were no significant differences in visual learning and working memory (Table).
+
+Table.  Effect Sizes for Neurocognitive Differences Between Schizophrenia With and Without Cardiovascular Risk Factors
+View LargeDownload
+Effect Sizes for Neurocognitive Differences Between Schizophrenia With and Without Cardiovascular Risk Factors(opens in new tab)
+Cognitive domain	No. of studies/patients	Hedges g (95% CI)a	P value	I2	τ2
+Metabolic syndrome					
+Global cognition	13/2800	0.313 (0.128 to 0.498)b	.001b	77.7b	0.08
+Attention/vigilance	11/2405	0.152 (0.028 to 0.275)b	.02b	36.8	0.01
+Reasoning/problem solving	2/1282	0.160 (0.046 to 0.274)b	.006b	0	0
+Speed of processing	11/2605	0.183 (0.080 to 0.285)b	<.001b	23.4	0.01
+Verbal learning	11/2564	0.401 (0.196 to 0.606)b	<.001b	79.6b	0.09
+Visual learning	2/220	–0.205 (–0.535 to 0.125)	.22	18.8	0.01
+Working memory	3/1369	0.072 (–0.117 to 0.261)	.46	36.4	0.01
+Diabetes					
+Global cognition	8/2976	0.322 (0.227 to 0.417)b	<.001b	0	0
+Attention/vigilance	7/2552	0.280 (0.064 to 0.497)b	.01b	72.9b	0.06
+Reasoning/problem solving	2/1484	0.399 (0.255 to 0.543)b	<.001b	0	0
+Speed of processing	7/2701	0.282 (0.154 to 0.409)b	<.001b	29.6	0.01
+Verbal learning	6/2605	0.229 (0.123 to 0.334)b	<.001b	0	0
+Visual learning	1/196	0.302 (0.016 to 0.589)b	.04b	NA	NA
+Working memory	2/1960	0.136 (–0.183 to 0.455)	.40	81.9b	0.04
+Obesity					
+Global cognition	8/2779	0.088 (–0.046 to 0.222)	.20	49.3	0.02
+Attention/vigilance	7/2404	0.050 (–0.042 to 0.142)	.29	0	0
+Reasoning/problem solving	3/1832	0.015 (–0.102 to 0.133)	.80	23.4	0
+Speed of processing	7/2500	0.072 (–0.018 to 0.161)	.12	0	0
+Verbal learning	6/1972	–0.016 (–0.193 to 0.161)	.86	49.7	0.02
+Visual learning	1/520	0.347 (0.161 to 0.534)b	<.001b	NA	NA
+Working memory	4/1602	0.018 (–0.112 to 0.148)	.79	11.2	0
+Overweight					
+Global cognition	8/2825	0.055 (–0.076 to 0.186)	.41	58.5b	0.02
+Attention/vigilance	7/2506	0.003 (–0.077 to 0.083)	.93	0	0
+Reasoning/problem solving	3/1936	–0.014 (–0.104 to 0.077)	.77	0	0
+Speed of processing	7/2588	–0.006 (–0.093 to 0.082)	.90	12.5	0
+Verbal learning	6/1905	–0.020 (–0.112 to 0.073)	.68	0	0
+Visual learning	1/677	0.237 (0.085 to 0.388)b	.002b	NA	NA
+Working memory	4/1400	0.016 (–0.092 to 0.123)	.78	0	0
+Obesity or overweight					
+Global cognition	9/3954	0.061 (–0.024 to 0.145)	.16	25.0	0
+Attention/vigilance	7/3329	0.012 (–0.092 to 0.117)	.82	40.2	0.01
+Reasoning/problem solving	3/2738	0.003 (–0.082 to 0.089)	.94	11.7	0
+Speed of processing	8/3537	0.033 (–0.063 to 0.128)	.50	31.9	0.01
+Verbal learning	6/2642	–0.021 (–0.103 to 0.061)	.62	0	0
+Visual learning	1/839	0.261 (0.124 to 0.399)b	<.001b	NA	NA
+Working memory	4/2065	0.007 (–0.104 to 0.118)	.90	13.2	0
+Hypertension					
+Global cognition	5/1899	0.210 (0.110 to 0.311)b	<.001b	0	0
+Attention/vigilance	4/1682	–0.041 (–0.262 to 0.179)	.71	51.5b	0.03
+Reasoning/problem solving	1/1330	0.271 (0.154 to 0.388)b	<.001b	NA	NA
+Speed of processing	4/1853	0.183 (0.012 to 0.355)b	.04b	36.7	0.01
+Verbal learning	5/1899	0.198 (0.041 to 0.356)b	.01b	28.1	0.01
+Visual learning	0	NA	NA	NA	NA
+Working memory	3/1713	0.150 (0.044 to 0.256)b	.006b	0	0
+Dyslipidemia					
+Global cognition	4/1761	–0.055 (–0.162 to 0.051)	.31	3.0	0
+Attention/vigilance	4/1644	0.091 (–0.114 to 0.296)	.38	48.9	0.02
+Reasoning/problem solving	1/1330	–0.068 (–0.184 to 0.048)	.25	NA	NA
+Speed of processing	4/1761	–0.058 (–0.230 to 0.113)	.50	35.7	0.01
+Verbal learning	3/1715	–0.074 (–0.198 to 0.051)	.25	15.1	0
+Visual learning	0	NA	NA	NA	NA
+Working memory	3/1714	–0.021 (–0.145 to 0.103)	.74	14.8	0
+Insulin resistance					
+Global cognition	1/193	–0.201 (–0.492 to 0.089)	.18	NA	NA
+Attention/vigilance	1/193	–0.318 (–0.609 to –0.026)b	.03b	NA	NA
+Reasoning/problem solving	0	NA	NA	NA	NA
+Speed of processing	1/193	–0.084 (–0.374 to 0.206)	.57	NA	NA
+Verbal learning	1/193	–0.168 (–0.458 to 0.122)	.26	NA	NA
+Visual learning	1/193	–0.196 (–0.487 to 0.094)	.19	NA	NA
+Working memory	0	NA	NA	NA	NA
+Type 2 Diabetes
+Global cognition was significantly associated with more impairment in patients with schizophrenia with vs without diabetes (8 studies; n = 2976; Hedges g = 0.32; 95% CI, 0.23-0.42; P < .001; I2 = 0%) (Table; eFigure 2 in the Supplement). The same was true for attention/vigilance (7 studies; n = 2552; Hedges g = 0.28; 95% CI, 0.06-0.50; P = .01; I2 = 72.9%), reasoning/problem solving (2 studies; n = 1484; Hedges g = 0.40; 95% CI, 0.26-0.54; P < .001; I2 = 0%), speed of processing (7 studies; n = 2701; Hedges g = 0.28; 95% CI, 0.15-0.41; P < .001; I2 = 29.6%), verbal learning (6 studies; n = 2605; Hedges g = 0.23; 95% CI, 0.12-0.33; P < .001; I2 = 0%), and visual learning (1 study; n = 196; Hedges g = 0.30; 95% CI, 0.02-0.59; P = .04). There was no significant difference in working memory (Table).
+
+Obesity and Overweight
+Global cognition did not differ significantly between patients with schizophrenia with vs without comorbid obesity, overweight, or obesity/overweight (Table; eFigures 3-5 in the Supplement). As a result of the leave-1-out meta-analysis, we found an obvious outlier study. Exclusion of the outlier study16 from the overweight analysis did not substantially change the primary finding but decreased heterogeneity to less than 50% (7 studies; n = 2148; P = .79; I2 = 0%) (eTable 4 in the Supplement).
+
+Despite no association for obesity/overweight with global cognition, visual learning was significantly worse in patients with schizophrenia with obesity, overweight, and obesity/overweight, but results were based on the same single study (Table). There were no significant differences in the other cognitive domains (Table).
+
+Arterial Hypertension
+Global cognition was significantly associated with impairment in patients with schizophrenia with vs without hypertension (5 studies; n = 1899; Hedges g = 0.21; 95% CI, 0.11-0.31; P < .001; I2 = 0%) (Table; eFigure 6 in the Supplement). The same was true for reasoning/problem solving (1 study; n = 1330; Hedges g = 0.27; 95% CI, 0.15-0.39; P < .001), speed of processing (4 studies; n = 1853; Hedges g = 0.18; 95% CI, 0.01-0.36; P = .04; I2 = 36.7%), verbal learning (5 studies; n = 1899; Hedges g = 0.20; 95% CI, 0.04-0.36; P = .01; I2 = 28.1%), and working memory (3 studies; n = 1713; Hedges g = 0.15; 95% CI, 0.04-0.26; P = .006; I2 = 0%). There was no significant difference in attention/vigilance (Table). No data for visual learning were available.
+
+Dyslipidemia
+Global cognition did not differ significantly between patients with schizophrenia with vs without dyslipidemia (Table; eFigure 7 in the Supplement). The same was true for all individual cognitive domains (Table), except for visual learning where no analyzable data were available.
+
+Insulin Resistance
+In the 1 study that focused on insulin resistance, global cognition did not differ significantly between patients with schizophrenia with vs without this risk factor (Table; eFigure 8 in the Supplement). A significant difference favoring patients with schizophrenia with insulin resistance was evident for attention/vigilance, but no significant differences were found for the other individual cognitive domains (Table).
+
+Publication Bias
+In 6 of 7 comparisons of the primary outcome global cognition with 3 or more studies, the funnel plot was asymmetrical. Conducting the trim-and-fill method to adjust for potential publication bias yielded similar effect sizes and statistical significance levels (eFigure 9 in the Supplement).
+
+Subgroup and Meta-regression Analyses
+The associations between the 7 examined CVD risk factors and global cognition as well as the 6 cognitive subdomains were consistent across the examined moderator variables of study region, mean population age, percentage of male individuals, duration of education, and illness duration (eTable 5 in the Supplement). Regarding obesity and overweight, there was a negative correlation between mean age or illness duration and global cognition (eTable 6 in the Supplement).
+
+Discussion
+To our knowledge, this is the largest and most comprehensive systematic review and meta-analysis of the association between CVD risk factors and cognition in people with schizophrenia. One prior meta-analysis7 only investigated associations between cognition and MetS and diabetes, while we added 5 additional CVD risk factors (+150%), including obesity, overweight, obesity/overweight, hypertension, dyslipidemia, and insulin resistance. Furthermore, whereas the prior systematic review and meta-analysis had investigated only 4 cognitive subdomains when assessing the association between MetS and cognition and 3 subdomains when doing so for diabetes,7 we investigated the associations of 6 cognitive subdomains for all investigated CVD risk factors.
+
+Results of this meta-analysis of the association between MetS and its components, including diabetes, indicate that patients with schizophrenia with vs without comorbid MetS, diabetes, or hypertension have more severe global cognitive deficits. The effect sizes for the association of MetS (Hedges g = 0.31) and diabetes (Hedges g = 0.32) with global cognitive impairment were in the small to moderate range and slightly higher than the effect size reported in the prior meta-analysis (Cohen d = 0.28 for both MetS and diabetes).7 The effect size for the association between hypertension and global cognition was in the small range (Hedges g = 0.21). However, impairment in global cognition was not significantly associated with obesity, overweight, and obesity/overweight, although point estimates were in the same direction as for MetS, diabetes, and hypertension. Conversely, global cognitive function was almost the same for patients with schizophrenia with vs without dyslipidemia. These results are mostly consistent with data from the general population. For example, while 1 study reported that diabetes and hypertension were significantly associated with cognitive impairment, the association between obesity or hyperlipidemia and cognitive impairment was less consistent.36 Another study reported that obesity was associated with cognitive impairment in children, adolescents, and adults; however, the association between obesity and cognition was uncertain in elderly individuals.37 The proportion of individuals diagnosed with MetS or diabetes increases rapidly at age 50 to 60 years, but overweight or obesity begins to develop at a younger age. The difference in timing when such CVD risk factors likely occur may influence whether or not cognitive impairment and an association with CVD risk factors is observed.
+
+There are several possible mechanisms linking CVD risk factors and cognitive impairment. Cognitive deficits associated with CVD risk factors are most likely associated with metabolic changes that are associated with microvascular and macrovascular processes thought to lead to structural abnormalities in the brain and subsequently to cognitive impairment. Indeed, a systematic review of imaging studies in patients with vascular risk factors suggested that CVD risk factors, including hypertension, diabetes, increased adiposity, and hyperlipidemia, are associated with abnormalities in white-matter microstructure and functional connectivity, gray matter reductions, and white-matter hyperintensities.38 Furthermore, insulin resistance has been associated with decreased hippocampal volume and impaired cognition.39 In addition, hypertension is a major risk factor for major and minor stroke events,40 which in its most severe form can lead to serious cognitive impairment and vascular dementia.
+
+Additionally, an increased level of systemic inflammation in patients with schizophrenia has been linked to cognitive difficulties.41 Moreover, in a 2019 meta-analysis of adjunctive anti-inflammatory drugs for schizophrenia, minocycline and pregnenolone were associated with significant improvement in cognition.42 Moreover, aerobic exercise, which reduces chronic inflammation, has been associated with increased hippocampal volume in patients with schizophrenia.43 Taken together, these results underscore the potential link between systemic inflammation and cognitive dysfunction and suggest that lifestyle interventions and anti-inflammatory agents may help improve cognition in people with schizophrenia.
+
+Our overall results of the association between CVD risk factors and cognitive dysfunction are strengthened by the fact that the findings were highly consistent when analyzing cognitive subdomains, in that presence of the respective CVD risk factor was significantly associated with poorer cognition in 5 of 6 cognitive domains for diabetes, 4 of 6 domains for MetS, and 4 of 5 domains with data for hypertension, whereas neither global cognition nor subdomains were significantly associated with obesity, overweight, obesity/overweight, or dyslipidemia when requiring 2 or more studies. Additionally, results were robust, as they were not altered when removing 1 large outlier study or adjusting analyses for potential publication bias. Moreover, in the exploratory subgroup analyses, results were consistent across the examined moderator variables.
+
+Among individuals later diagnosed with schizophrenia, studies have found cognitive impairment to be detectable early in development almost a decade before the onset of psychosis.44 In fact, several studies have provided preliminary evidence of connections between cognitive impairment in people with schizophrenia and genes in the neurotrophic, cell adhesion, serotonergic, dopaminergic, and sodium channel systems.45 Considering these preexisting cognitive deficits, the additional cognitive impairment contributed by CVD risk factors is likely clinically important. The documented association between the degree of cognitive performance and level of functioning in schizophrenia suggests that further decrements in cognitive performance would likely contribute to additional functional decline.46 Therefore, addressing CVD risk factors could potentially help prevent further deterioration in cognition and improve functioning.
+
+Cross-sectional and intervention studies have found that physical activity and fitness are associated with better cognitive performance,47 greater gray and white matter volumes,48 and higher levels of brain plasticity promoting neurotrophic factors.49 Consistent with these cross-sectional results, a meta-analysis of 10 intervention studies found that exercise was associated with improved cognitive functioning among people with schizophrenia.50 Exercise had greatest associations with the neurocognitive domains of working memory, attention and vigilance, and social cognition.51 It is also possible that poor cognitive functioning results in a less active/poorer lifestyle choices.
+
+Cognitive remediation therapy has been proposed as being a promising intervention to improve cognitive and functional impairment in schizophrenia; however, a 2018 study found that its positive effects were only apparent for individuals with schizophrenia without MetS.51 Thus, the brain alterations associated with MetS may provide an environment that interferes with benefits of cognitive remediation therapy.
+
+Clearly, the full range of pharmacological interventions and other lifestyle changes (eg, diet) for CVD risk factors are treatment options for individuals with schizophrenia who have hypertension, diabetes, obesity, hypertension, and/or dyslipidemia. However, the problem is that those with schizophrenia have low rates of access to such care.52 Houselessness, separation of medical from psychiatric care, and illness symptoms, including negative symptoms, contribute to the low rates of medical care for CVD in schizophrenia. Routine physical health monitoring and interventions to improve physical health in people with schizophrenia are urgently needed to maintain or restore physical and mental health and improve functional outcomes.53,54 Collaborative care models that integrate behavioral and medical care are likely to be particularly useful for addressing CVD risk in those with schizophrenia.55
+
+Limitations
+Several limitations of the current meta-analysis need to be considered. First, analyzed data were not longitudinal and were limited to nonrandomized studies; therefore, the current findings may have been influenced by uncontrolled confounds within each study (eg, illness severity, physical exercise, diet, smoking). Additionally, patients may have been receiving medications (eg, anticholinergics, antipsychotics, benzodiazepines) that can affect cognitive functioning and/or CVD risk factors, thereby possibly influencing the observed associations between CVD risk factors and cognition. Furthermore, although meta-regression analyses found that the results were generally consistent across tested moderators, it is possible that between-study differences in factors, such as treatment setting, treatments, cultural backgrounds, and selection criteria, may have influenced the findings. Second, cognitive test batteries varied across studies, which might have affected the results. Third, CVD risk factors were only assessed categorically. Particularly, dyslipidemia is a heterogeneous category, and potential effects of total or low density-lipoprotein cholesterol or triglyceride levels could not be examined. Therefore, further studies should also investigate hypercholesterolemia, hypertriglyceridemia, insulin resistance, prediabetes, and prehypertension but especially also the effect of continuously measured CVD risk factors. Fourth, CVD risk factors were considered in isolation. Given known correlations among CVD risk factors, separating unique contributions of each as well as possible additive effects of multiple risk factors is another agenda for future research. Fifth, results were significantly heterogeneous for several of the examined CVD risk factors and cognitive domains, meaning that the effect sizes varied significantly across the meta-analyzed studies, which is likely due to differences regarding study setting, population characteristics, and using cognitive tests. Finally, the number of studies, particularly those focusing on certain specific CVD risk factors, was still relatively small, which limited the power especially for the analyses of cognitive subdomains and the exploratory moderator analyses.
+
+Nevertheless, this is the largest and most comprehensive meta-analysis of the association between common CVD risk factors in people with schizophrenia and global cognition as well as specific cognitive domains to date and to our knowledge. Results of this meta-analysis highlight potential targets for intervention and research. Additional cross-sectional and longitudinal studies examining the effect of presence of and changes in continuous and categorical CVD risk factors in large samples of patients with schizophrenia should be conducted. Of particular interest are studies assessing the effect on cognitive performance via improving individual or combinations of CVD risk factors.
+
+Conclusions
+Findings of this meta-analysis confirm and extend previous results documenting a significant association between cognitive impairment in schizophrenia and CVD risk factors, particularly MetS, diabetes, and arterial hypertension. In individuals with CVD risk factors, cognitive impairment should be detected, and CVD risk factors and cognition should be managed. Additionally, accumulation or worsening of CVD risk factors should be prevented as much as possible, choosing psychotropic medications with low risk to worsen CVD risk factors and cognition, and promoting healthy lifestyle behaviors. Well-designed prospective studies are needed to further explore the magnitude, mechanisms, and reversibility of the association between CVD risk factors and cognitive impairment among individuals with schizophrenia.
+
+Article Information
+Corresponding Author: Christoph U. Correll, MD, The Zucker Hillside Hospital, Psychiatry Research, Northwell Health, 75-59 263rd St, Glen Oaks, NY 11004 (ccorrell@northwell.edu).
+
+Accepted for Publication: December 10, 2020.
+
+Published Online: March 3, 2021. doi:10.1001/jamapsychiatry.2021.0015
+
+Author Contributions: Drs Hagi and Correll had full access to all of the data in the study and take responsibility for the integrity of the data and the accuracy of the data analysis.
+
+Concept and design: Hagi, Nosaka, Lee, Friedman, Han, Correll.
+
+Acquisition, analysis, or interpretation of data: All authors.
+
+Drafting of the manuscript: Hagi, Nosaka, Han.
+
+Critical revision of the manuscript for important intellectual content: Hagi, Nosaka, Dickinson, Lindenmayer, Lee, Friedman, Boyer, Abdul-Rashid, Correll.
+
+Statistical analysis: Hagi, Han.
+
+Administrative, technical, or material support: Nosaka, Dickinson, Lindenmayer, Lee, Friedman, Boyer.
+
+Supervision: Lee, Friedman, Correll.
+
+Conflict of Interest Disclosures: Dr Lindenmayer reports grants from Roche, Alkermes, Astellas, Takeda, Lundbeck, Otsuka, Neurocrine, and, Intra-Cellular Therapies during the conduct of the study; consulting for Janssen, Lundbeck, and Newron; and has a patent to Multi Health Systems issued and with royalties paid. Dr Lee reports grants from Ministry of Health National Medical Research Council in Singapore during the conduct of the study. Dr Correll reports grants and personal fees from Janssen/Johnson & Johnson and Takeda outside the submitted work; personal fees from Acadia, Alkermes, Allergan, Angelini, Axsome, Boehringer Ingelheim, Gedeon Richter, Gerson Lehrman Group, Indivior, Intra-Cellular Therapies, LB Pharmaceuticals, Lundbeck, MedAvante-ProPhase, Medscape, Merck, Neurocrine, Noven, Otsuka, Pfizer, Recordati, Rovi, Sumitomo Dainippon, Sunovion, Supernus, Teva, and Servier outside the submitted work; provided expert testimony for Janssen, Otsuka, and Bristol Myers Squibb; served on a data safety monitoring board for Boehringer Ingelheim, Lundbeck, Rovi, Supernus, and Teva; is a stock option holder of LB Pharma; and received royalties from UpToDate. No other disclosures were reported.
+
+Funding/Support: This meta-analysis was financed by Sumitomo Dainippon Pharma.
+
+Role of the Funder/Sponsor: The funder had no influence on the content of the article or the decision to publish it, and the corresponding author had full access to all data in the meta-analysis and had final responsibility for the decision to submit it for publication.
+
+Additional Contributions: Editorial and medical writing support was provided Edward Schweizer, MD, of Paladin Consulting Group and was funded by Sumitomo Dainippon Pharma.
+
+References
+1.
+Hjorthøj  C﻿, Stürup  AE﻿, McGrath  JJ﻿, Nordentoft  M﻿.  Years of potential life lost and life expectancy in schizophrenia: a systematic review and meta-analysis. ﻿  Lancet Psychiatry. 2017;4(4):295-301. doi:10.1016/S2215-0366(17)30078-0PubMedGoogle ScholarCrossref
+2.
+Correll  CU﻿, Solmi  M﻿, Veronese  N﻿,  et al.  Prevalence, incidence and mortality from cardiovascular disease in patients with pooled and specific severe mental illness: a large-scale meta-analysis of 3,211,768 patients and 113,383,368 controls. ﻿  World Psychiatry. 2017;16(2):163-180. doi:10.1002/wps.20420PubMedGoogle ScholarCrossref
+3.
+Mitchell  AJ﻿, Vancampfort  D﻿, Sweers  K﻿, van Winkel  R﻿, Yu  W﻿, De Hert  M﻿.  Prevalence of metabolic syndrome and metabolic abnormalities in schizophrenia and related disorders–a systematic review and meta-analysis. ﻿  Schizophr Bull. 2013;39(2):306-318. doi:10.1093/schbul/sbr148PubMedGoogle ScholarCrossref
+4.
+Vancampfort  D﻿, Wampers  M﻿, Mitchell  AJ﻿,  et al.  A meta-analysis of cardio-metabolic abnormalities in drug naïve, first-episode and multi-episode patients with schizophrenia versus general population controls. ﻿  World Psychiatry. 2013;12(3):240-250. doi:10.1002/wps.20069PubMedGoogle ScholarCrossref
+5.
+De Hert  M﻿, Detraux  J﻿, van Winkel  R﻿, Yu  W﻿, Correll  CU﻿.  Metabolic and cardiovascular adverse effects associated with antipsychotic drugs. ﻿  Nat Rev Endocrinol. 2011;8(2):114-126. doi:10.1038/nrendo.2011.156PubMedGoogle ScholarCrossref
+6.
+Qiu  C﻿, Fratiglioni  L﻿.  A major role for cardiovascular burden in age-related cognitive decline. ﻿  Nat Rev Cardiol. 2015;12(5):267-277. doi:10.1038/nrcardio.2014.223PubMedGoogle ScholarCrossref
+7.
+Bora  E﻿, Akdede  BB﻿, Alptekin  K﻿.  The relationship between cognitive impairment in schizophrenia and metabolic syndrome: a systematic review and meta-analysis. ﻿  Psychol Med. 2017;47(6):1030-1040. doi:10.1017/S0033291716003366PubMedGoogle ScholarCrossref
+8.
+Kahn  RS﻿, Sommer  IE﻿, Murray  RM﻿,  et al.  Schizophrenia. ﻿  Nat Rev Dis Primers. 2015;1:15067. doi:10.1038/nrdp.2015.67PubMedGoogle ScholarCrossref
+9.
+Millan  MJ﻿, Agid  Y﻿, Brüne  M﻿,  et al.  Cognitive dysfunction in psychiatric disorders: characteristics, causes and the quest for improved therapy. ﻿  Nat Rev Drug Discov. 2012;11(2):141-168. doi:10.1038/nrd3628PubMedGoogle ScholarCrossref
+10.
+Moher  D﻿, Liberati  A﻿, Tetzlaff  J﻿, Altman  DG﻿; PRISMA Group.  Preferred reporting items for systematic reviews and meta-analyses: the PRISMA statement. ﻿  BMJ. 2009;339:b2535. doi:10.1136/bmj.b2535PubMedGoogle ScholarCrossref
+11.
+Boyer  L﻿, Richieri  R﻿, Dassa  D﻿,  et al.  Association of metabolic syndrome and inflammation with neurocognition in patients with schizophrenia. ﻿  Psychiatry Res. 2013;210(2):381-386. doi:10.1016/j.psychres.2013.06.020PubMedGoogle ScholarCrossref
+12.
+Han  M﻿, Huang  XF﻿, Chen  DC﻿, Xiu  M﻿, Kosten  TR﻿, Zhang  XY﻿.  Diabetes and cognitive deficits in chronic schizophrenia: a case-control study. ﻿  PLoS One. 2013;8(6):e66299. doi:10.1371/journal.pone.0066299PubMedGoogle Scholar
+13.
+Dickinson  D﻿, Gold  JM﻿, Dickerson  FB﻿, Medoff  D﻿, Dixon  LB﻿.  Evidence of exacerbated cognitive deficits in schizophrenia patients with comorbid diabetes. ﻿  Psychosomatics. 2008;49(2):123-131. doi:10.1176/appi.psy.49.2.123PubMedGoogle ScholarCrossref
+14.
+Friedman  JI﻿, Wallenstein  S﻿, Moshier  E﻿,  et al.  The effects of hypertension and body mass index on cognition in schizophrenia. ﻿  Am J Psychiatry. 2010;167(10):1232-1239. doi:10.1176/appi.ajp.2010.09091328PubMedGoogle ScholarCrossref
+15.
+Rashid  NAA﻿, Lim  J﻿, Lam  M﻿, Chong  SA﻿, Keefe  RS﻿, Lee  J﻿.  Unraveling the relationship between obesity, schizophrenia and cognition. ﻿  Schizophr Res. 2013;151(1-3):107-112. doi:10.1016/j.schres.2013.09.020PubMedGoogle ScholarCrossref
+16.
+Guo  X﻿, Zhang  Z﻿, Wei  Q﻿, Lv  H﻿, Wu  R﻿, Zhao  J﻿.  The relationship between obesity and neurocognitive function in Chinese patients with schizophrenia. ﻿  BMC Psychiatry. 2013;13:109. doi:10.1186/1471-244X-13-109PubMedGoogle ScholarCrossref
+17.
+Abou Kassm  S﻿, Hoertel  N﻿, Naja  W﻿,  et al; CSA Study group.  Metabolic syndrome among older adults with schizophrenia spectrum disorder: prevalence and associated factors in a multicenter study. ﻿  Psychiatry Res. 2019;275:238-246. doi:10.1016/j.psychres.2019.03.036PubMedGoogle ScholarCrossref
+18.
+Adamowicz  K﻿, Kucharska-Mazur  J﻿.  Dietary behaviors and metabolic syndrome in schizophrenia patients. ﻿  J Clin Med. 2020;9(2):537. doi:10.3390/jcm9020537PubMedGoogle ScholarCrossref
+19.
+Boyer  L﻿, Testart  J﻿, Michel  P﻿,  et al.  Neurophysiological correlates of metabolic syndrome and cognitive impairment in schizophrenia: a structural equation modeling approach. ﻿  Psychoneuroendocrinology. 2014;50:95-105. doi:10.1016/j.psyneuen.2014.07.019PubMedGoogle ScholarCrossref
+20.
+Caligiuri  MP﻿, Jeste  DV﻿.  Association of diabetes with dyskinesia in older psychosis patients. ﻿  Psychopharmacology (Berl). 2004;176(3-4):281-286. doi:10.1007/s00213-004-1893-8PubMedGoogle ScholarCrossref
+21.
+de Nijs  J﻿, Pet  MA﻿; GROUP Investigators.  Metabolic syndrome in schizophrenia patients associated with poor premorbid school performance in early adolescence. ﻿  Acta Psychiatr Scand. 2016;133(4):289-297. doi:10.1111/acps.12528PubMedGoogle ScholarCrossref
+22.
+Depp  CA﻿, Strassnig  M﻿, Mausbach  BT﻿,  et al.  Association of obesity and treated hypertension and diabetes with cognitive ability in bipolar disorder and schizophrenia. ﻿  Bipolar Disord. 2014;16(4):422-431. doi:10.1111/bdi.12200PubMedGoogle ScholarCrossref
+23.
+Fang  X﻿, Wang  Y﻿, Chen  Y﻿, Ren  J﻿, Zhang  C﻿.  Association between IL-6 and metabolic syndrome in schizophrenia patients treated with second-generation antipsychotics. ﻿  Neuropsychiatr Dis Treat. 2019;15:2161-2170. doi:10.2147/NDT.S202159PubMedGoogle ScholarCrossref
+24.
+Grover  S﻿, R  P﻿, Sahoo  S﻿,  et al.  Relationship of metabolic syndrome and neurocognitive deficits in patients with schizophrenia. ﻿  Psychiatry Res. 2019;278:56-64. doi:10.1016/j.psychres.2019.05.023PubMedGoogle ScholarCrossref
+25.
+Guo  X﻿, Zhang  Z﻿, Zhu  W﻿, Lian  N﻿, Lu  H﻿, Zhao  J﻿.  Cognitive functioning in schizophrenia with or without diabetes. ﻿  Zhong Nan Da Xue Bao Yi Xue Ban. 2011;36(8):724-727. doi:10.3969/j.issn.1672-7347.2011.08.004PubMedGoogle Scholar
+26.
+Hadhoud  KM﻿, Fouad  A﻿.  Effect of diabetes and schizophrenia on cognitive function in Egyptians. ﻿  Zagazig Univ Med J.﻿ 2013; 19(6):619-627. doi:10.21608/ZUMJ.2013.4330Google Scholar
+27.
+Li  C﻿, Zhan  G﻿, Rao  S﻿, Zhang  H﻿.  Metabolic syndrome and its factors affect cognitive function in chronic schizophrenia complicated by metabolic syndrome. ﻿  J Nerv Ment Dis. 2014;202(4):313-318. doi:10.1097/NMD.0000000000000124PubMedGoogle ScholarCrossref
+28.
+Lin  C﻿, Chen  K﻿, Zhang  R﻿,  et al.  The prevalence, risk factors, and clinical characteristics of insulin resistance in Chinese patients with schizophrenia. ﻿  Compr Psychiatry. 2020;96:152145. doi:10.1016/j.comppsych.2019.152145PubMedGoogle Scholar
+29.
+Lindenmayer  JP﻿, Khan  A﻿, Kaushik  S﻿,  et al.  Relationship between metabolic syndrome and cognition in patients with schizophrenia. ﻿  Schizophr Res. 2012;142(1-3):171-176. doi:10.1016/j.schres.2012.09.019PubMedGoogle ScholarCrossref
+30.
+Meyer  JM﻿, Nasrallah  HA﻿, McEvoy  JP﻿,  et al.  The Clinical Antipsychotic Trials Of Intervention Effectiveness (CATIE) Schizophrenia Trial: clinical comparison of subgroups with and without the metabolic syndrome. ﻿  Schizophr Res. 2005;80(1):9-18. doi:10.1016/j.schres.2005.07.015PubMedGoogle ScholarCrossref
+31.
+Micoulaud-Franchi  JA﻿, Faugere  M﻿, Boyer  L﻿,  et al.  Association of metabolic syndrome with sensory gating deficits in patients with chronic schizophrenia. ﻿  Psychoneuroendocrinology. 2015;57:125-133. doi:10.1016/j.psyneuen.2015.04.005PubMedGoogle ScholarCrossref
+32.
+Takayanagi  Y﻿, Cascella  NG﻿, Sawa  A﻿, Eaton  WW﻿.  Diabetes is associated with lower global cognitive function in schizophrenia. ﻿  Schizophr Res. 2012;142(1-3):183-187. doi:10.1016/j.schres.2012.08.034PubMedGoogle ScholarCrossref
+33.
+Wysokiński  A﻿, Dzienniak  M﻿, Kłoszewska  I﻿.  Effect of metabolic abnormalities on cognitive performance and clinical symptoms in schizophrenia. ﻿  Arch Psychiatry Psychother. 2013; 4:13-25. doi:10.12740/APP/19967Google ScholarCrossref
+34.
+Zhang  BH﻿, Han  M﻿, Zhang  XY﻿,  et al.  Gender differences in cognitive deficits in schizophrenia with and without diabetes. ﻿  Compr Psychiatry. 2015;63:1-9. doi:10.1016/j.comppsych.2015.07.003PubMedGoogle ScholarCrossref
+35.
+Zhang  C﻿, Fang  X﻿, Yao  P﻿,  et al.  Metabolic adverse effects of olanzapine on cognitive dysfunction: a possible relationship between BDNF and TNF-alpha. ﻿  Psychoneuroendocrinology. 2017;81:138-143. doi:10.1016/j.psyneuen.2017.04.014PubMedGoogle ScholarCrossref
+36.
+van den Berg  E﻿, Kloppenborg  RP﻿, Kessels  RP﻿, Kappelle  LJ﻿, Biessels  GJ﻿.  Type 2 diabetes mellitus, hypertension, dyslipidemia and obesity: a systematic comparison of their impact on cognition. ﻿  Biochim Biophys Acta. 2009;1792(5):470-481. doi:10.1016/j.bbadis.2008.09.004﻿PubMedGoogle ScholarCrossref
+37.
+Smith  E﻿, Hay  P﻿, Campbell  L﻿, Trollor  JN﻿.  A review of the association between obesity and cognitive function across the lifespan: implications for novel approaches to prevention and treatment. ﻿  Obes Rev. 2011;12(9):740-755. doi:10.1111/j.1467-789X.2011.00920.xPubMedGoogle ScholarCrossref
+38.
+Friedman  JI﻿, Tang  CY﻿, de Haas  HJ﻿,  et al.  Brain imaging changes associated with risk factors for cardiovascular and cerebrovascular disease in asymptomatic patients. ﻿  JACC Cardiovasc Imaging. 2014;7(10):1039-1053. doi:10.1016/j.jcmg.2014.06.014PubMedGoogle ScholarCrossref
+39.
+Rasgon  NL﻿, Kenna  HA﻿, Wroolie  TE﻿,  et al.  Insulin resistance and hippocampal volume in women at risk for Alzheimer’s disease. ﻿  Neurobiol Aging. 2011;32(11):1942-1948. doi:10.1016/j.neurobiolaging.2009.12.005PubMedGoogle ScholarCrossref
+40.
+Wajngarten  M﻿, Silva  GS﻿.  Hypertension and stroke: update on treatment. ﻿  Eur Cardiol. 2019;14(2):111-115. doi:10.15420/ecr.2019.11.1PubMedGoogle ScholarCrossref
+41.
+Khandaker  GM﻿, Cousins  L﻿, Deakin  J﻿, Lennox  BR﻿, Yolken  R﻿, Jones  PB﻿.  Inflammation and immunity in schizophrenia: implications for pathophysiology and treatment. ﻿  Lancet Psychiatry. 2015;2(3):258-270. doi:10.1016/S2215-0366(14)00122-9PubMedGoogle ScholarCrossref
+42.
+Cho  M﻿, Lee  TY﻿, Kwak  YB﻿, Yoon  YB﻿, Kim  M﻿, Kwon  JS﻿.  Adjunctive use of anti-inflammatory drugs for schizophrenia: a meta-analytic investigation of randomized controlled trials. ﻿  Aust N Z J Psychiatry. 2019;53(8):742-759. doi:10.1177/0004867419835028PubMedGoogle ScholarCrossref
+43.
+Maurus  I﻿, Hasan  A﻿, Röh  A﻿,  et al.  Neurobiological effects of aerobic exercise, with a focus on patients with schizophrenia. ﻿  Eur Arch Psychiatry Clin Neurosci. 2019;269(5):499-515. doi:10.1007/s00406-019-01025-w﻿PubMedGoogle ScholarCrossref
+44.
+Kahn  RS﻿, Keefe  RS﻿.  Schizophrenia is a cognitive illness: time for a change in focus. ﻿  JAMA Psychiatry. 2013;70(10):1107-1112. doi:10.1001/jamapsychiatry.2013.155
+ArticlePubMedGoogle ScholarCrossref
+45.
+Zai  G﻿, Robbins  TW﻿, Sahakian  BJ﻿, Kennedy  JL﻿.  A review of molecular genetic studies of neurocognitive deficits in schizophrenia. ﻿  Neurosci Biobehav Rev. 2017;72:50-67. doi:10.1016/j.neubiorev.2016.10.024PubMedGoogle ScholarCrossref
+46.
+Fett  AK﻿, Viechtbauer  W﻿, Dominguez  MD﻿, Penn  DL﻿, van Os  J﻿, Krabbendam  L﻿.  The relationship between neurocognition and social cognition with functional outcomes in schizophrenia: a meta-analysis. ﻿  Neurosci Biobehav Rev. 2011;35(3):573-588. doi:10.1016/j.neubiorev.2010.07.001PubMedGoogle ScholarCrossref
+47.
+Stubbs  B﻿, Vancampfort  D﻿, Hallgren  M﻿,  et al.  EPA guidance on physical activity as a treatment for severe mental illness: a meta-review of the evidence and Position Statement from the European Psychiatric Association (EPA), supported by the International Organization of Physical Therapists in Mental Health (IOPTMH). ﻿  Eur Psychiatry. 2018;54:124-144. doi:10.1016/j.eurpsy.2018.07.004PubMedGoogle ScholarCrossref
+48.
+McEwen  SC﻿, Hardy  A﻿, Ellingson  BM﻿,  et al.  Prefrontal and hippocampal brain volume deficits: role of low physical activity on brain plasticity in first-episode schizophrenia patients. ﻿  J Int Neuropsychol Soc. 2015;21(10):868-879. doi:10.1017/S1355617715000983PubMedGoogle ScholarCrossref
+49.
+Kimhy  D﻿, Vakhrusheva  J﻿, Bartels  MN﻿,  et al.  Aerobic fitness and body mass index in individuals with schizophrenia: Implications for neurocognition and daily functioning. ﻿  Psychiatry Res. 2014;220(3):784-791. doi:10.1016/j.psychres.2014.08.052PubMedGoogle ScholarCrossref
+50.
+Firth  J﻿, Stubbs  B﻿, Rosenbaum  S﻿,  et al.  Aerobic exercise improves cognitive functioning in people with schizophrenia: a systematic review and meta-analysis. ﻿  Schizophr Bull. 2017;43(3):546-556. doi:10.1093/schbul/sbw115PubMedGoogle Scholar
+51.
+Bosia  M﻿, Buonocore  M﻿, Bechi  M﻿,  et al.  Improving cognition to increase treatment efficacy in schizophrenia: effects of metabolic syndrome on cognitive remediation outcomes. ﻿  Front Psychiatry. 2018;9:647. doi:10.3389/fpsyt.2018.00647PubMedGoogle ScholarCrossref
+52.
+Nasrallah  HA﻿, Meyer  JM﻿, Goff  DC﻿,  et al.  Low rates of treatment for hypertension, dyslipidemia and diabetes in schizophrenia: data from the CATIE schizophrenia trial sample at baseline. ﻿  Schizophr Res. 2006;86(1-3):15-22. doi:10.1016/j.schres.2006.06.026PubMedGoogle ScholarCrossref
+53.
+Vancampfort  D﻿, Firth  J﻿, Correll  CU﻿,  et al.  The impact of pharmacological and non-pharmacological interventions to improve physical health outcomes in people with schizophrenia: a meta-review of meta-analyses of randomized controlled trials. ﻿  World Psychiatry. 2019;18(1):53-66. doi:10.1002/wps.20614PubMedGoogle ScholarCrossref
+54.
+Tosh  G﻿, Clifton  AV﻿, Xia  J﻿, White  MM﻿.  Physical health care monitoring for people with serious mental illness. ﻿  Cochrane Database Syst Rev. 2014;3(1):CD008298. doi:10.1002/14651858.CD008298.pub3PubMedGoogle Scholar
+55.
+Kilbourne  AM﻿, Bramlet  M﻿, Barbaresso  MM﻿,  et al.  SMI life goals: description of a randomized trial of a collaborative care model to improve outcomes for persons with serious mental illness. ﻿  Contemp Clin Trials. 2014;39(1):74-85. doi:10.1016/j.cct.2014.07.007PubMedGoogle ScholarCrossref

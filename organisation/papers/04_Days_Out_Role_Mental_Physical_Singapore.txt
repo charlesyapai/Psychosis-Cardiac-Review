@@ -1,0 +1,185 @@
+Source #4
+=========
+
+Title: Days Out of Role Due to Mental and Physical Conditions: Results from the Singapore Mental Health Study
+
+Authors: Edimansyah Abdin, Clarissa Ong, Siow Ann Chong, Janhavi Ajit Vaingankar, Mythily Subramaniam
+
+DOI: https://doi.org/10.1371/journal.pone.0148248
+PubMed: https://pubmed.ncbi.nlm.nih.gov/26840741/
+PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4739696/
+
+Database: PubMed / MEDLINE (Psychosis-related)
+
+---
+
+
+Abstract
+Objective
+The aim of the current study was to evaluate the relative contributions of mental and physical conditions to days out of role among adults aged 18 years and above in Singapore.
+
+Methods
+The Singapore Mental Health Study was a cross-sectional epidemiological survey of a nationally representative sample of residents aged 18 years or older. Diagnosis of mental disorders was established using the Composite International Diagnostic Interview; while chronic physical conditions were established using a checklist. Days out of role were assessed using a WHO Disability Assessment Schedule item. Multivariate regression analyses were used to estimate individual-level and societal-level effects of disorders.
+
+Results
+Overall, 8.7% of respondents reported at least one day out of role, with a mean of 5.8 days. The most disabling conditions at the individual level were cancer (118.9 additional days), cardiovascular diseases (93.5), and bipolar disorder (71.0). At the societal level, cardiovascular diseases contributed the highest population attributable risk proportion (45%), followed by cancer (39.3%), and hypertension (13.5%).
+
+Conclusions
+Mental and physical conditions are linked to significant losses in productivity for society as well as role disability for individuals, underscoring the need to enhance prevention and intervention efforts to increase overall productivity and improve individual functioning.
+
+Introduction
+An increasing number of studies have focused on quantifying the indirect cost of physical and mental disorders in order to inform public health policy decisions. Research evaluating the economic burden of disorders is important as mental and physical illnesses are prevalent, and represent substantial societal costs in terms of lost work productivity [1–3]. Results from the WHO World Mental Health Surveys indicated 12-month prevalence estimates ranging from 4.3% to 26.4% for any mental disorder across 14 countries [2], while Alonso et al. [4] reported that 53.2% of their respondents from 24 countries were suffering from at least one physical condition. The Singapore Mental Health Study (SMHS) conducted between 2009 and 2010 found that the lifetime prevalence of any mental disorder was 12.0% [5], and that of any physical disorder was 42.6% [6].
+
+Effort has been made to define these productivity costs monetarily. For instance, lost productivity costs due to premature cancer-related mortality in Europe in 2008 amounted to €75 billion [3], while the total cost of mental and neurological disorders in Europe in 2010 was €798 billion [7]. In Australia, the cost associated with mental health conditions was estimated to be AU$2.5 billion [8]. Given these figures, it is evident that mental and physical conditions have a significant, negative impact on the economy.
+
+Mental and physical disorders are also associated with high role impairment [2, 4, 9], compromising the individual’s ability to perform everyday tasks. For example, the WHO World Mental Health Surveys reported substantial role disability associated with serious mental disorders [2] and chronic physical illnesses [4]. In addition, the overall rate of disability in individuals with mental disorders in Singapore was higher compared to those without mental disorders [10], corroborating previous research [4], which found a link between mental disorders and disability.
+
+A metric that has commonly been used to measure role impairment is the number of days out of role, with epidemiological studies in various countries–including the United States [11], Brazil [12], Iraq [13], and Germany [4]–utilizing this measure. For example, health-related role disability can be quantified as almost 3.6 billion days out of role in the U.S. population, with mental disorders being responsible for more than half as many disability days as physical conditions [11]. However, to our knowledge, no large-scale study on role functioning has been conducted in a multi-ethnic Asian population.
+
+In examining the construct of role disability, it is imperative to consider the influence of comorbid conditions, which have been found to exacerbate the burden associated with lost productivity [14]. Yet, few studies have adjusted for comorbid effects in their calculations of days out of role [4]. Given that more than 70% of SMHS participants who were diagnosed with any mental disorder also had a comorbid psychiatric or physical condition, analyses that fail to account for comorbidity would bias findings on the cost of illnesses in Singapore, inflating estimates of days out of role attributed to individual disorders. Therefore, the present investigation aims to evaluate the relative contributions of mental and chronic physical disorders to days out of role among adults aged 18 years and above, while statistically adjusting for comorbidity.
+
+Materials and Methods
+Sample
+Data for the present study was extracted from the SMHS. The SMHS was a cross-sectional, epidemiological survey that utilized a nationally representative sample of the Singapore resident population, comprising those aged 18 years or older. The study was approved by the National Healthcare Group, Domain Specific Review Board and participants provided written informed consent (parents or guardians gave informed consent on behalf of participants aged between 18 and 20 years). Disproportionate stratified sampling was used to ensure the inclusion of equivalent proportions of the three main ethnic groups in Singapore (i.e., Chinese, Malay, and Indian). Face-to-face household interviews were conducted with 6,616 respondents between December 2009 and December 2010, and yielded a response rate of 75.9%. The SMHS methodology has been described in detail in a previous article [15].
+
+Measures
+Diagnoses of mental disorders were ascertained using version 3.0 of the Composite International Diagnostic Interview (CIDI)[16]. This is a fully structured, lay-administered diagnostic instrument used to determine lifetime and 12-month prevalence of mental disorders using the definitions and criteria of the Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition (DSM-IV) and the International Classification of Diseases, Tenth Revision (ICD-10). The mental disorders assessed in the present study were major depressive disorder (MDD), dysthymia, bipolar disorder, generalized anxiety disorder (GAD), obsessive-compulsive disorder (OCD), and alcohol use disorders (i.e., alcohol abuse and alcohol dependence). Only disorders present in the 12 months prior to the interview were considered for this investigation.
+
+Chronic physical conditions were evaluated using a modified version of the CIDI checklist of chronic medical disorders [16]. Participants were asked if they had ever been told by a doctor that they had any of the following conditions: 1) respiratory disorders (asthma, chronic lung disease, such as chronic bronchitis or emphysema), 2) diabetes, 3) hypertension and high blood pressure, 4) chronic pain (arthritis or rheumatism, back problems including disk or spine, migraine headaches), 5) cancer, 6) neurological disorders (epilepsy, convulsion, Parkinson’s disease), 7) cardiovascular disorders (stroke or major paralysis, heath attack, coronary heart disease, angina, congestive heart failure or other heart disease), and 8) ulcer and chronic inflamed bowel (stomach ulcer, chronic inflamed bowel, enteritis or colitis).
+
+Disability was assessed using the World Mental Health (WMH) Surveys version of the WHO Disability Assessment Schedule-II (WHODAS-II)[17]. In particular, days out of role was measured with an item that asked participants to report the number of days out of the past 30 they were “totally unable to work or carry out [their] normal activities” due to problems with physical health, mental health, or use of alcohol or drugs.
+
+Statistical Analysis
+Statistical analyses were carried out using the Statistical Analysis Software (SAS) System version 9.2 and STATA version 13. A series of multivariate regression models was used to estimate the joint predictive associations of mental and physical disorders with reported days out of role in the past 30 days, controlling for age, gender, ethnicity, and employment. As the outcome variable (days out of role) was distributed with many zeros, we performed several modeling procedures to assess this problem when predicting days out of role. A number of different model specifications that included an ordinary least squares (OLS) regression model, six generalized linear models (GLMs) with (1) a log link function and constant error variance, (2) a log link function and error variance proportional to the mean, (3) a log link function and error variance proportional to the mean squared, (4) a square root function and constant error variance, (5) a square root and error variance proportional to the mean, and (6) a square root and error variance proportional to the mean squared, and seven count models ((1) a negative binomial regression, (2) a zero-truncated Poisson regression, (3) a zero-truncated negative binomial regression, (4) a zero-inflated Poisson regression, (5) a zero-inflated negative binomial regression, (6) a Poisson-logit hurdle regression, and (7) a negative binomial-logit hurdle regression model were tested. We selected the best model using standard diagnostic tests [18, 19]. The negative binomial-logit hurdle regression model (NB-L hurdle; also known as two-part model), which consists of a binary component, e.g. logit model, for the first part and a zero-truncated negative binomial model for the second part, was found to be the best-fitting model (detailed results of model comparisons are available upon request).
+
+Given that comorbidity among the disorders was common in our sample [6, 20], we included interaction terms that captured the effects of comorbidity in our NB-L hurdle regression model. The sample size was too small to allow for each of the 32,752 (215–16 = 32,752) logically possible interactions among the 15 mental and chronic physical disorders in the model. Therefore, it was necessary to make some simplifying assumptions about the effects of comorbidity, using various multivariate model specifications that are described elsewhere [4, 21]. The series of models began with an additive model, which included a separate predictor for each disorder without any interaction terms (Model 1). Model 2 then included a series of dummy predictor variables for number of disorders (e.g., a dummy variable for respondents who had solely one disorder, another for respondents with exactly two disorders, etc.) without information about types of disorders. Model 2 was predicated on the assumption that the type of disorder is unimportant once number of disorders is known. Model 3 then combined the 15 predictors for each disorder from Model 1 with the dummy predictors for number of disorders (starting with 2) from Model 2. Finally, Model 4 was similar to Model 3 but allowed for the effects of each disorder to be a linear function of the number of other disorders by including the interaction terms of disorder with the number of other mental or physical disorders. All models were adjusted for age, gender, ethnicity, and employment. Model 3 was found to be the best-fitting model (AIC = 9068.582 vs. 9181.2344–9633.9766 for the other models). Table 1 shows the multivariate associations of type of disorder with days out of role from the NB-L hurdle model.
+
+thumbnail	Download:
+PPTPowerPoint slide
+PNGlarger image
+TIFForiginal image
+Table 1. Multivariate associations of type of disorder with days out of role from the NB-L hurdle model.
+https://doi.org/10.1371/journal.pone.0148248.t001
+
+We used the population attributable risk proportion (PARP) to describe societal-level effects. We calculated the PARP using the Stata punaf command within the negative binomial regression framework [22]. The PARP can be interpreted as the proportion of days totally out of role that could have been alleviated if the predictor disorder did not exist [4]. Standard errors (SE) were estimated using the Taylor series linearization method and multivariate significance tests were evaluated using χ2 tests based on design corrected coefficient variance-covariance matrices. Statistical significance was evaluated at the <0.05 level using two-sided tests.
+
+Results
+Demographic Characteristics
+Six thousand six hundred and six respondents were included in the present analyses, after 10 cases were removed due to missing outcome data. The sample comprised 51.5% female and 48.5% male respondents, with a mean age of 44 years (range: 18–89 years). Seventy-seven percent of respondents were Chinese, 12.3% were Malay, 8.3% were Indian, and 2.4% belonged to other ethnic groups. The majority of the sample were currently married (62.4%) and employed (70.9%). Table 2 shows the demographic characteristics of the respondents with and without days out of role
+
+thumbnail	Download:
+PPTPowerPoint slide
+PNGlarger image
+TIFForiginal image
+Table 2. Demographic characteristics of the respondents with and without days out of role.
+https://doi.org/10.1371/journal.pone.0148248.t002
+
+Distribution of Days out of Role
+Table 3 shows the distribution of days out of role in the past 30 days prior to the interview. The mean number of health-related days out of role in the past 30 days was 0.5 in the overall sample. Nine percent of respondents reported at least one day out of role and the mean number of health-related days out of role among those with any days out of role was 5.8.
+
+thumbnail	Download:
+PPTPowerPoint slide
+PNGlarger image
+TIFForiginal image
+Table 3. Distribution of days out of role in the past 30 days prior to interview.
+https://doi.org/10.1371/journal.pone.0148248.t003
+
+Disorder Prevalence Estimates
+The mean number of days out of role per year by disorder is presented in Table 4. These days out of role estimates are annualized assuming a constant incidence rate. Nearly half (43.9%) of the sample had one or more disorders. The proportion who reported any physical disorder (42.6%) was considerably higher than the proportion who had any mental disorder (4.4%). Respondents with at least one physical or mental disorder had a mean of 1.6 disorders, with 15.9% of them having at least two conditions. Mean days out of role per year varied by disorder. Respondents with cancer (65.1 days), cardiovascular diseases (34.6), and bipolar disorder (24.8) had the highest mean days out of role in the sample.
+
+thumbnail	Download:
+PPTPowerPoint slide
+PNGlarger image
+TIFForiginal image
+Table 4. Mean number of days out of role (DOR) per year by disorder.
+https://doi.org/10.1371/journal.pone.0148248.t004
+
+Table 5 shows the additional yearly days totally out of role (individual-level effects) as well as the PARPs for each condition after adjusting for age, gender, ethnicity, employment status, number, and type of comorbid disorders. The most disabling conditions were cancer (118.9 additional days), cardiovascular diseases (93.5), and bipolar disorder (71.0). However, cardiovascular diseases contributed the highest population attributable risk proportion (PARP; 45.0%), followed by cancer (39.3%), and hypertension (13.5%).
+
+thumbnail	Download:
+PPTPowerPoint slide
+PNGlarger image
+TIFForiginal image
+Table 5. Additional Yearly Days out of Role (Individual-Level Effects)a and PARPs (Societal-Level Effects) by Disorder.
+https://doi.org/10.1371/journal.pone.0148248.t005
+
+Discussion
+Our results indicate that mental and physical disorders in Singapore are associated with substantial role disability from both an individual and societal perspective. PARP was higher for physical disorders (42%) than for mental disorders (4.4%). This discrepancy can be partially explained by the higher prevalence of physical disorders, which is almost 10 times that of mental disorders. In other words, physical disorders represent a greater societal cost because more people in the population are affected by them. Furthermore, we only considered 7 individual psychiatric disorders in contrast to the 8 broad groups of physical disorders, rendering a direct comparison between “mental disorders” and “physical disorders” difficult to interpret. For instance, Alonso et al. [4] found that panic disorder and post-traumatic stress disorder were among the top three contributors of additional days out of role among mental disorders, but these two conditions were not examined in the present study. There is also the possibility of underreporting of disability associated with psychiatric symptoms in our sample, given the tendency to somatize in Chinese culture [23, 24].
+
+The disorders most strongly associated with disability on both measures (i.e., additional days out of role and PARP) were cardiovascular diseases, cancer, and hypertension. On the individual level, cancer was ranked the most disabling physical condition, whereas bipolar disorder was the most impairing among mental disorders, indicating that the functioning of individuals with these conditions is most severely compromised. These findings are consistent with results from the Singapore Burden of Disease Study carried out in 2004, which listed cardiovascular diseases and cancer as disease control priorities in Singapore [25]. Therefore, more effort needs to be dedicated to improving the accessibility, availability, and quality of care for these conditions.
+
+With regard to PARP, cardiovascular disease was among the top three most impairing physical conditions, along with cancer and hypertension, whereas MDD and bipolar disorder contributed the most disability among mental conditions. The identification of disorders most strongly linked to role disability on a societal level, controlling for the effects of comorbidity, has important public health policy implications. For example, such information can be used to guide the formulation of policies aimed at mitigating loss of work productivity through prevention and intervention. Moreover, given that the indirect costs (e.g., loss of productivity) of disorders typically exceed the direct costs [26, 27], focusing resources on prevention and treatment may prove to be both clinically and economically beneficial in the long run.
+
+The results of our study underscore the importance of including comorbidity in investigations concerning the impact of psychiatric and physical conditions, as the best-fitting model in our analyses indicated significant comorbid effects. Controlling for these effects is important because differences in disability could be due to the presence of co-existing conditions rather than the individual disorders themselves. Consequently, findings based on discrepant models (those that adjust for comorbidity vs. those that do not) may lead to varying–even contradictory–recommendations for treatment and policy planning.
+
+The prominence of comorbidity in the current statistical model suggests that co-occurring conditions should not be neglected in clinical practice or in policy development. Indeed, it appears that treating illnesses in isolation will not be as effective at ameliorating health-related disability as comprehensive treatment of all presenting disorders. Similarly, comorbid status should be considered in public health policies, alongside impairing individual conditions.
+
+This study has a few limitations that should be considered when interpreting its findings. First, the presence of chronic physical conditions was based on self-report rather than clinical assessment or medical reports. However, this method of data collection has been used in similar epidemiological studies [4, 13, 28]. In addition, previous research has found acceptable to good concordance across self-report and objective data (e.g., general practitioner-reported information, medical records) for various chronic physical conditions [29–31]. Second, we used a non-exhaustive list of conditions–including only common chronic physical conditions and selected mental disorders. Mental disorders associated with relatively high levels of disability, such as panic disorder, social phobia, and post-traumatic stress disorder, were not examined in the present analyses. Thus, the number of days out of role attributed to mental disorders in the present paper is likely to be an underestimate. Finally, our analyses only considered the absolute number of days out of role, discounting measures of partial disability in which work efficiency or quality–but not time–is compromised (e.g., presenteeism). Because they only take total disability into account, our days out of role calculations underestimate the real loss of work productivity.
+
+Despite these limitations, the current findings provide strong support for the need to improve the care of certain mental and physical conditions (e.g., bipolar disorder, cancer) in Singapore. Doing so would not only enhance individual functioning, but could also contribute to increases in work productivity on a societal level. Still, future research that examines a more comprehensive group of conditions taking into account the impact of comorbidity, and includes partial disability in its estimates of role impairment is needed.
+
+Author Contributions
+Conceived and designed the experiments: MS SAC JAV EA. Performed the experiments: EA CO MS SAC JAV. Analyzed the data: EA CO. Contributed reagents/materials/analysis tools: EA CO MS SAC JAV. Wrote the paper: EA CO MS SAC JAV.
+
+References
+1.Chatterji P, Alegria M, Takeuchi D. Psychiatric disorders and labor market outcomes: evidence from the National Comorbidity Survey-Replication. J Health Econ. 2011;30(5):858–68. pmid:21782264
+View ArticlePubMed/NCBIGoogle Scholar
+2.Demyttenaere K, Bruffaerts R, Posada-Villa J, Gasquet I, Kovess V, Lepine JP, et al. Prevalence, severity, and unmet need for treatment of mental disorders in the World Health Organization World Mental Health Surveys. JAMA. 2004;291(21):2581–90. pmid:15173149
+View ArticlePubMed/NCBIGoogle Scholar
+3.Hanly P, Soerjomataram I, Sharp L. Measuring the societal burden of cancer: the cost of lost productivity due to premature cancer-related mortality in Europe. Int J Cancer. 2015;136(4):E136–45. pmid:25066804
+View ArticlePubMed/NCBIGoogle Scholar
+4.Alonso J, Petukhova M, Vilagut G, Chatterji S, Heeringa S, Ustun TB, et al. Days out of role due to common physical and mental conditions: results from the WHO World Mental Health surveys. Mol Psychiatry. 2011;16(12):1234–46. pmid:20938433
+View ArticlePubMed/NCBIGoogle Scholar
+5.Chong SA, Abdin E, Vaingankar JA, Heng D, Sherbourne C, Yap M, et al. A population-based survey of mental disorders in Singapore. Ann Acad Med Singapore. 2012;41(2):49–66. pmid:22498852
+View ArticlePubMed/NCBIGoogle Scholar
+6.Chong SA, Abdin E, Nan L, Vaingankar JA, Subramaniam M. Prevalence and impact of mental and physical comorbidity in the adult Singapore population. Ann Acad Med Singapore. 2012;41(3):105–14. pmid:22538737
+View ArticlePubMed/NCBIGoogle Scholar
+7.Olesen J, Gustavsson A, Svensson M, Wittchen HU, Jonsson B, CDBE2010 study group, et al. The economic cost of brain disorders in Europe. Eur J Neurol. 2012;19(1):155–62. pmid:22175760
+View ArticlePubMed/NCBIGoogle Scholar
+8.Schofield DJ, Shrestha RN, Percival R, Passey ME, Callander EJ, Kelly SJ. The personal and national costs of mental health conditions: impacts on income, taxes, government support payments due to lost labour force participation. BMC Psychiatry. 2011;11:72. pmid:21526993
+View ArticlePubMed/NCBIGoogle Scholar
+9.Kessler RC, Aguilar-Gaxiola S, Alonso J, Chatterji S, Lee S, Ormel J, et al. The global burden of mental disorders: an update from the WHO World Mental Health (WMH) surveys. Epidemiol Psichiatr Soc. 2009;18(1):23–33. pmid:19378696
+View ArticlePubMed/NCBIGoogle Scholar
+10.Subramaniam M, Abdin E, Vaingankar JA, Chong SA. Gender differences in disability in a multiethnic Asian population: the Singapore Mental Health Study. Compr Psychiatry. 2013;54(4):381–7. pmid:23190706
+View ArticlePubMed/NCBIGoogle Scholar
+11.Merikangas KR, Ames M, Cui L, Stang PE, Ustun TB, Von Korff M, et al. The impact of comorbidity of mental and physical conditions on role disability in the US adult household population. Arch Gen Psychiatry. 2007;64(10):1180–8. pmid:17909130
+View ArticlePubMed/NCBIGoogle Scholar
+12.Andrade LH, Baptista MC, Alonso J, Petukhova M, Bruffaerts R, Kessler RC, et al. Days out-of-role due to common physical and mental health problems: results from the Sao Paulo Megacity Mental Health Survey, Brazil. Clinics (Sao Paulo). 2013;68(11):1392–9.
+View ArticleGoogle Scholar
+13.Al-Hamzawi AO, Rosellini AJ, Lindberg M, Petukhova M, Kessler RC, Bruffaerts R. The role of common mental and physical disorders in days out of role in the Iraqi general population: results from the WHO World Mental Health Surveys. J Psychiatr Res. 2014;53:23–9. pmid:24581572
+View ArticlePubMed/NCBIGoogle Scholar
+14.Stuhldreher N, Leibing E, Leichsenring F, Beutel ME, Herpertz S, Hoyer J, et al. The costs of social anxiety disorder: the role of symptom severity and comorbidities. J Affect Disord. 2014;165:87–94. pmid:24882183
+View ArticlePubMed/NCBIGoogle Scholar
+15.Subramaniam M, Vaingankar J, Heng D, Kwok KW, Lim YW, Yap M, et al. The Singapore Mental Health Study: an overview of the methodology. Int J Methods Psychiatr Res. 2012;21(2):149–57. pmid:22331628
+View ArticlePubMed/NCBIGoogle Scholar
+16.Kessler RC, Ustun TB. The World Mental Health (WMH) Survey Initiative Version of the World Health Organization (WHO) Composite International Diagnostic Interview (CIDI). Int J Methods Psychiatr Res. 2004;13(2):93–121. pmid:15297906
+View ArticlePubMed/NCBIGoogle Scholar
+17.Von Korff M, Crane PK, Alonso J, Vilagut G, Angermeyer MC, Bruffaerts R, et al. Modified WHODAS-II provides valid measure of global disability but filter items increased skewness. J Clin Epidemiol. 2008;61(11):1132–43. pmid:18619808
+View ArticlePubMed/NCBIGoogle Scholar
+18.Buntin MB, Zaslavsky AM. Too much ado about two-part models and transformation? Comparing methods of modeling Medicare expenditures. J Health Econ. 2004;23(3):525–42. pmid:15120469
+View ArticlePubMed/NCBIGoogle Scholar
+19.Hilbe J. Modeling count data. New York, USA: Cambridge University Press; 2014.
+20.Subramaniam M, Abdin E, Picco L, Vaingankar JA, Chong SA. Multiple chronic medical conditions: prevalence and risk factors—results from the Singapore Mental Health Study. Gen Hosp Psychiatry. 2014;36(4):375–81. pmid:24713327
+View ArticlePubMed/NCBIGoogle Scholar
+21.Alonso J, Vilagut G, Chatterji S, Heeringa S, Schoenbaum M, Bedirhan Ustun T, et al. Including information about co-morbidity in estimates of disease burden: results from the World Health Organization World Mental Health Surveys. Psychol Med. 2011;41(4):873–86. pmid:20553636
+View ArticlePubMed/NCBIGoogle Scholar
+22.Newson R. Attributable and unattributable risk and fractions and other scenario comparisons. The Stata Journal. 2013;13:672–98.
+View ArticleGoogle Scholar
+23.Parker G, Cheah YC, Roy K. Do the Chinese somatize depression? A cross-cultural study. Soc Psychiatry Psychiatr Epidemiol. 2001;36(6):287–93. pmid:11583458
+View ArticlePubMed/NCBIGoogle Scholar
+24.Ryder AG, Yang J, Zhu X, Yao S, Yi J, Heine SJ, et al. The cultural shaping of depression: somatic symptoms in China, psychological symptoms in North America? J Abnorm Psychol. 2008;117(2):300–13. pmid:18489206
+View ArticlePubMed/NCBIGoogle Scholar
+25.Phua HP, Chua AV, Ma S, Heng D, Chew SK. Singapore's burden of disease and injury 2004. Singapore Med J. 2009;50(5):468–78. pmid:19495514
+View ArticlePubMed/NCBIGoogle Scholar
+26.Addo R, Nonvignon J, Aikins M. Household costs of mental health care in Ghana. J Ment Health Policy Econ. 2013;16(4):151–9. pmid:24526584
+View ArticlePubMed/NCBIGoogle Scholar
+27.Smit F, Cuijpers P, Oostenbrink J, Batelaan N, de Graaf R, Beekman A. Costs of nine common mental disorders: implications for curative and preventive psychiatry. J Ment Health Policy Econ. 2006;9(4):193–200. pmid:17200596
+View ArticlePubMed/NCBIGoogle Scholar
+28.Mall S, Lund C, Vilagut G, Alonso J, Williams DR, Stein DJ. Days out of role due to mental and physical illness in the South African stress and health study. Soc Psychiatry Psychiatr Epidemiol. 2015;50(3):461–8. pmid:25096982
+View ArticlePubMed/NCBIGoogle Scholar
+29.Hansen H, Schafer I, Schon G, Riedel-Heller S, Gensichen J, Weyerer S, et al. Agreement between self-reported and general practitioner-reported chronic conditions among multimorbid patients in primary care—results of the MultiCare Cohort Study. BMC Fam Pract. 2014;15:39. pmid:24580758
+View ArticlePubMed/NCBIGoogle Scholar
+30.Kriegsman DM, Penninx BW, van Eijk JT, Boeke AJ, Deeg DJ. Self-reports and general practitioner information on the presence of chronic diseases in community dwelling elderly. A study on the accuracy of patients' self-reports and on determinants of inaccuracy. J Clin Epidemiol. 1996;49(12):1407–17. pmid:8970491
+View ArticlePubMed/NCBIGoogle Scholar
+31.Okura Y, Urban LH, Mahoney DW, Jacobsen SJ, Rodeheffer RJ. Agreement between self-report questionnaires and medical record data was substantial for diabetes, hypertension, myocardial infarction and stroke but not for heart failure. J Clin Epidemiol. 2004;57(10):1096–103. pmid:15528061
+View ArticlePubMed/NCBIGoogle Scholar

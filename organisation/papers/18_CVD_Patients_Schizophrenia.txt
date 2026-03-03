@@ -1,0 +1,28 @@
+Source #18
+==========
+
+Title: Cardiovascular disease in patients with schizophrenia
+
+Authors: Leonard Kritharides, Vincent Chow, Tim Jr Lambert
+
+DOI: https://doi.org/10.5694/mja16.00650
+Journal: Medical Journal of Australia (2017)
+
+Database: Web of Science
+
+NOTE from original search: "(not SEA)" - this paper is not focused on Southeast Asia.
+
+---
+
+Summary
+
+Patients with schizophrenia die on average 25 years earlier than the general population, and this gap appears to be increasing.
+Most of the excess mortality is due to premature cardiovascular deaths rather than suicide.
+Many psychotropic agents are orexigenic and can increase weight and promote dyslipidaemia.
+Traditional cardiac risk factors are undertreated among patients with schizophrenia, and they are less likely to receive cardiac revascularisation than those without a mental illness.
+Clozapine is an atypical antipsychotic medication effective for treatment of refractory schizophrenia, but is associated with the risk of myocarditis and cardiomyopathy.
+Established protocols in Australia screen for myocarditis for patients who are initiating clozapine therapy and for long term monitoring for cardiomyopathy with echocardiography.
+Coordinated care between tertiary providers, general practitioners and primary health care professionals should monitor the physical health of people with psychosis or schizophrenia at least annually and treatment should be offered accordingly.
+
+
+

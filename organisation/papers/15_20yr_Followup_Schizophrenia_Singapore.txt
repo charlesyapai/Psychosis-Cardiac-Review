@@ -1,0 +1,26 @@
+Source #15
+==========
+
+Title: A 20-year follow-up study on schizophrenia in Singapore
+
+Authors: J. Kua, K. E. Wong, E. H. Kua, W. F. Tsoi
+
+DOI: https://doi.org/10.1034/j.1600-0447.2003.00107.x
+Journal: Acta Psychiatrica Scandinavica (2003)
+
+Database: Web of Science
+
+NOTE from original search: "(no cardiovascular)" - this paper does not focus on cardiovascular outcomes.
+
+---
+
+Abstract only
+Objective: To assess the outcome and predictors of patients with schizophrenia 20 years later.
+
+Method: The patients, aged 15–39 years, with diagnosis of schizophrenia and first admitted to a national mental hospital in Singapore in 1975 were included. In 1980, 1985, 1990 and 1995, their hospital records were examined and the patients were interviewed to determine their working and treatment status. Possible predictors of good outcome and suicide data were determined.
+
+Results: A total of 402 patients were included. Over 20 years, there was lower percentage of patients working full time and proportionately more patients were receiving out-patient treatment. Overall, about two-third of the patients had a good/fair outcome. Shorter illness duration before admission was significantly associated with a good outcome. The suicide rate was the highest in the first 10 years.
+
+Conclusion: Most patients with schizophrenia had a good/fair outcome at 20 years.
+
+

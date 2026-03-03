@@ -1,0 +1,29 @@
+Source #8
+=========
+
+Title: Estimating 10-year cardiovascular disease risk in Asian patients with schizophrenia
+
+Authors: Gurpreet Rekhi, Toe Toe Khyne, Jimmy Lee
+
+DOI: https://doi.org/10.1016/j.genhosppsych.2016.09.005
+PubMed: https://pubmed.ncbi.nlm.nih.gov/27796257/
+
+Database: PubMed / MEDLINE (Schizophrenia-related)
+
+---
+Abstract only
+
+Abstract
+Objective: This study aims to describe the cardiovascular risk profile of Asian patients with schizophrenia.
+
+Methods: Data was extracted from the databases of 139 patients with schizophrenia and 206 controls from two previous studies conducted at the Institute for Mental Health (IMH), Singapore. Their medical and smoking histories were obtained, and anthropometric parameters measured. Framingham risk score (FRS) calculator using body mass index was used to compute the 10-year cardiovascular disease risk (FRSBMI) and the vascular age (VABMI) for each participant. Data on fasting lipids were available for 80 patients and all the controls; hence the FRS for lipids (FRSlipids) and VA (VAlipids) were also computed. The difference between VA and actual age was computed as VAdiff.
+
+Results: The 10-year CVD risk and VAdiff based on lipids as well as BMI were significantly higher for patients compared to controls (all p<0.01). There was a strong correlation between FRSlipids and FRSBMI (r=0.97, p<0.001). Significantly higher numbers of patients than controls were smokers and obese; and reported having dyslipidaemia.
+
+Conclusions: We found a high risk of CVD in patients with schizophrenia as compared to controls; and conclude that patients with schizophrenia need regular physical health monitoring, especially for cardiovascular risk factors.
+
+Keywords: Cardiovascular disease; Framingham risk score; Metabolic disorders; Schizophrenia; Vascular age.
+
+
+
+

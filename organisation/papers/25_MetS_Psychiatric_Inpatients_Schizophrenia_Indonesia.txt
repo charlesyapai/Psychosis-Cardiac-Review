@@ -1,0 +1,43 @@
+Source #25
+==========
+
+Title: Metabolic syndrome among psychiatric inpatients with schizophrenia in Indonesia
+
+Authors: Marthoenis Marthoenis, Marion C. Aichberger, Ibrahim Puteh, Syahrial Syahrial, Meryam Schouler-Ocak
+
+DOI: https://doi.org/10.1016/j.ajp.2015.04.004
+Link: https://www.sciencedirect.com/science/article/abs/pii/S1876201815000489
+Journal: Asian Journal of Psychiatry (2015)
+
+Database: Others / Google Scholar
+
+---
+
+Abstract
+Despite the fact that antipsychotic medication increases the risk of metabolic syndrome (MetS), the rate of MetS among psychiatric patients in Indonesia is rarely reported. This study aimed to investigate the prevalence of MetS among inpatients with schizophrenia in Indonesia. Eighty-six hospitalised psychiatric patients with schizophrenia were randomly recruited, and underwent physical examination including a blood test. MetS was assessed based on the International Diabetes Federation (IDF) criteria for South Asia. Among the sample, only eight patients (9.3%) met the IDF criteria for MetS. Women have a higher rate of MetS than men (23.8% vs 4.6%; p = 0.02). Reduced high-density lipoprotein (HDL) cholesterol was the most frequent (81.4%) metabolic abnormality among them, followed by central obesity (29.1%), raised triglycerides (23.3%), raised fasting plasma glucose (12.8%), and raised blood pressure (10.5%). Among the various antipsychotics, no differences in MetS prevalence were observed in this population. The rate of MetS among the psychiatric inpatients in this study is lower compared both to the previously reported rate in the general population and to the findings among psychiatric patients with schizophrenia in developed countries. Several factors related to the reduced rate of MetS in this psychiatric inpatient population will be discussed.
+Introduction
+Schizophrenia is a severe and chronic mental disorder that requires long-term medical treatment. The introduction of first-generation antipsychotics in the 1950s and second-generation antipsychotics in the 1980s have helped to gradually alleviate the suffering of patients with schizophrenia (Kane, 1999). While second-generation antipsychotics or atypical antipsychotics have been found to be highly effective in particular against positive symptoms in schizophrenia, they have also been found to alter the patient's appetite, weight, serum glucose and their response to insulin (Mathews and Muzina, 2007). These changes are often related to the development of a metabolic syndrome (Mendelson, 2007). Metabolic syndrome constitutes several interrelated abnormalities including obesity, insulin resistance, dyslipidemia, impaired glucose tolerance and hypertension (Newcomer, 2005, Reaven, 1999). Many studies and meta-analyses have suggested the exacerbating effects of antipsychotics on the development of MetS (Kannabiran and Singh, 2008, McIntyre et al., 2001, Mitchell et al., 2013, Rummel-Kluge et al., 2010). The severity of the effects varied depending on the type of medication (Rummel-Kluge et al., 2010). Nevertheless, increasing rates of cardiovascular disease, physical morbidity and premature mortality as the result of psychiatric medications have become a major concern (De Hert et al., 2011, Saha et al., 2007). The treatment of individuals with schizophrenia, therefore, should also consider the possible metabolic outcomes.
+The prevalence of MetS risk factors is high among individuals with schizophrenia. A meta-analysis by Mitchell et al. (2013) suggested an overall MetS rate of 32.5%, with a relatively small difference between the rates among in- and out-patients (30.4% for inpatients vs. 31.8% for outpatients). Mitchell et al. (2013) also found that age and duration of illness had a modest influence on the rate of MetS, while country of origin, definition criteria of MetS and gender had only a minor to no appreciable effect.
+The rates of MetS among individuals with schizophrenia have been reported for some Southeast Asian countries, with 46% in Singapore (Lee et al., 2012), 35 to 37% in Thailand (Suttajit and Pilakanta, 2013), and 46.7% in Malaysia (Said et al., 2012). The rate of MetS in the general population of Indonesia was 28.4%, with hypertension being the most common metabolic abnormality in men and central obesity in women (Soewondo et al., 2010). Moreover, the rate of MetS among elderly Indonesians was 18.2% and 6.6% in women and men, respectively (Kamso, 2008). Until the time of this study, no data on the prevalence of MetS and factors associated with MetS among individuals with mental disorders in Indonesia has been available.
+In addition, despite the guidelines for monitoring blood profiles during the prescription of the second generation of APs (De Hert et al., 2006, Horn et al., 2012), blood tests are rarely performed in some psychiatric hospitals in Indonesia. This study therefore aimed to investigate the prevalence rate of MetS among inpatients with schizophrenia in a large psychiatric hospital in Indonesia.
+Access through your organization
+Check access to the full text by signing in through your organization.
+
+Section snippets
+Study design and participants
+This cross-sectional study was conducted in Aceh psychiatric hospital in Indonesia. The hospital is the main referral centre and the only psychiatric hospital in Aceh province. During data collection in May 2014, the hospital was treating around 663 psychiatric inpatients. Using the simple random sampling technique, a sample of 86 inpatients was included in the study. The sample size was based on the calculation of a 10% margin of error and a 95% confident interval, which reveals that a minimum 
+Results
+Of 86 psychiatric inpatients included in this study, all were diagnosed with schizophrenia. The median age was 33, ranging from 20 to 71 years. Sixty-five (75.6%) patients were male and the majority was single (n = 69, 80.2%). The mean age was not significantly different between genders (p = 0.8). The median hospital stay was six months, ranging from two weeks to 61 months. Furthermore, none of the patients had ever attended a university, and 11 (12.8%) of them did not have any formal education at
+Discussion
+We found that only 9.3% of inpatients with schizophrenia in a large psychiatric hospital in Indonesia fulfilled the IDF criteria for MetS. Before this study was conducted, blood tests to monitor the risk of developing MetS among patients taking the APs had never been conducted in this hospital. The situation is similar in many other psychiatric hospitals in Indonesia. To the best of our knowledge, this study is the first to report the prevalence rate of MetS among psychiatric patients in a
+Conclusion
+The prevalence of MetS among psychiatric inpatients with schizophrenia in a psychiatric hospital in Indonesia might be lower than previously reported in western industrialised countries. However, regular blood monitoring should be implemented in order to help identify any alterations in metabolic abnormality. Where the supply and equipment for laboratory tests is limited, changes in weight and waist measurement of patients taking APs could be monitored as an alternative. Socio-economic factors
+Funding
+This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.
+Contributors
+The study was conceptualised and designed by Marthoenis, Marion Aichberger and Meryam Schouler-Ocak. Marthoenis, Ibrahim Puteh and Syahrial collected the data. Marthoenis analysed the data and wrote the initial manuscript. All authors revised, commented and agreed on the final manuscript.
+Conflict of interest statement
+The authors declare no conflict of interest.
+Acknowledgements
+The authors would like to thank the director of Aceh Psychiatric Hospital, Dr. Amren Rahim, MKes, for his supports during data collection for this study.
+
